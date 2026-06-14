@@ -1,0 +1,179 @@
+/* Variables de color para que sea fácil cambiarlos */
+:root {
+    /* RELLENAR: Pueden cambiar estos códigos HEX (#) por los colores de la profesión */
+    --primary-color: #b3bcc5;       /* Color de énfasis principal */
+    --secondary-color: #17b860;     /* Color de énfasis secundario */
+    --background-color: #f4f7f6;    /* Fondo general de la página */
+    --text-color: #333333;          /* Color del texto */
+    --card-background: #ffffff;    /* Fondo de las tarjetas blancas */
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background-color: var(--background-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 20px;
+}
+
+/* Tarjeta de Encabezado (Header) */
+.profile-card {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: white;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 15px;
+    max-width: 600px;
+    margin: 0 auto 20px auto;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.avatar {
+    font-size: 50px;
+    background: white;
+    width: 80px;
+    height: 80px;
+    line-height: 80px;
+    border-radius: 50%;
+    margin: 0 auto 15px auto;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.profile-card h1 {
+    font-size: 24px;
+    margin-bottom: 5px;
+}
+
+.profile-card h2 {
+    font-size: 16px;
+    font-weight: 300;
+    opacity: 0.9;
+}
+
+.quote {
+    font-style: italic;
+    margin-top: 15px;
+    font-size: 14px;
+    border-top: 1px solid rgba(255,255,255,0.3);
+    padding-top: 10px;
+}
+
+/* Contenedor centralizado */
+.container {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Estilo para las secciones tipo tarjetas */
+.card {
+    background: var(--card-background);
+    padding: 20px;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.card h3 {
+    color: var(--primary-color);
+    margin-bottom: 12px;
+    border-bottom: 2px solid var(--background-color);
+    padding-bottom: 5px;
+}
+
+.card h4 {
+    color: var(--secondary-color);
+    margin-bottom: 5px;
+}
+
+.card h5 {
+    margin-top: 10px;
+    color: #555;
+}
+
+p {
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+ul {
+    margin-left: 20px;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+li {
+    margin-bottom: 5px;
+}
+
+/* NUEVO: Contenedor y estilos para las imágenes entre secciones */
+.image-container {
+    width: 100%;
+    max-width: 600px;
+    margin: 15px auto;
+    border-radius: 12px;
+    overflow: hidden; /* Mantiene las esquinas redondeadas si la foto es grande */
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.section-img {
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover; /* Ajusta la proporción de la imagen estéticamente */
+}
+
+/* Área del botón interactivo */
+.action-area {
+    text-align: center;
+    margin: 25px 0;
+}
+
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 24px;
+    font-size: 15px;
+    border-radius: 25px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+}
+
+button:hover {
+    filter: brightness(85%); /* Oscurece el color principal automáticamente al pasar el cursor */
+}
+
+/* Clases de control para JavaScript (Mostrar/Ocultar) */
+.hidden {
+    display: none;
+}
+
+.show {
+    display: block;
+    margin-top: 15px;
+    padding: 15px;
+    background: #e2f0d9;
+    color: #385723;
+    border-radius: 8px;
+    font-weight: bold;
+    animation: fadeIn 0.5s ease;
+}
+
+footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 12px;
+    color: #777;
+}
+
+/* Animación de aparición suave */
+@keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
