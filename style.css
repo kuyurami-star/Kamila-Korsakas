@@ -1,11 +1,10 @@
 /* Variables de color para que sea fácil cambiarlos */
 :root {
-    /* RELLENAR: Pueden cambiar estos códigos HEX (#) por los colores de la profesión */
-    --primary-color: #b3bcc5;       /* Color de énfasis principal */
-    --secondary-color: #17b860;     /* Color de énfasis secundario */
-    --background-color: #f4f7f6;    /* Fondo general de la página */
-    --text-color: #333333;          /* Color del texto */
-    --card-background: #ffffff;    /* Fondo de las tarjetas blancas */
+    --primary-color: #b3bcc5;
+    --secondary-color: #17b860;
+    --background-color: #f4f7f6;
+    --text-color: #333;
+    --card-background: #ffffff;
 }
 
 * {
@@ -22,7 +21,7 @@ body {
     padding: 20px;
 }
 
-/* Tarjeta de Encabezado (Header) */
+/* Tarjeta de Encabezado */
 .profile-card {
     background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
     color: white;
@@ -64,13 +63,12 @@ body {
     padding-top: 10px;
 }
 
-/* Contenedor centralizado */
+/* Contenedor de las secciones */
 .container {
     max-width: 600px;
     margin: 0 auto;
 }
 
-/* Estilo para las secciones tipo tarjetas */
 .card {
     background: var(--card-background);
     padding: 20px;
@@ -111,23 +109,6 @@ li {
     margin-bottom: 5px;
 }
 
-/* NUEVO: Contenedor y estilos para las imágenes entre secciones */
-.image-container {
-    width: 100%;
-    max-width: 600px;
-    margin: 15px auto;
-    border-radius: 12px;
-    overflow: hidden; /* Mantiene las esquinas redondeadas si la foto es grande */
-    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
-}
-
-.section-img {
-    width: 100%;
-    height: auto;
-    display: block;
-    object-fit: cover; /* Ajusta la proporción de la imagen estéticamente */
-}
-
 /* Área del botón interactivo */
 .action-area {
     text-align: center;
@@ -146,10 +127,9 @@ button {
 }
 
 button:hover {
-    filter: brightness(85%); /* Oscurece el color principal automáticamente al pasar el cursor */
+    background-color: #004085;
 }
 
-/* Clases de control para JavaScript (Mostrar/Ocultar) */
 .hidden {
     display: none;
 }
@@ -157,7 +137,7 @@ button:hover {
 .show {
     display: block;
     margin-top: 15px;
-    padding: 15px;
+    padding: 10px;
     background: #e2f0d9;
     color: #385723;
     border-radius: 8px;
@@ -172,7 +152,7 @@ footer {
     color: #777;
 }
 
-/* Animación de aparición suave */
+/* Animación simple para el JS */
 @keyframes fadeIn {
     from { opacity: 0; }
     to { opacity: 1; }
